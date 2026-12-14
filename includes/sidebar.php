@@ -46,7 +46,7 @@ $rolMostrar = $nombreRol[$rolActual] ?? 'Usuario';
         <?php endif; ?>
 
         <?php if (canAccess('equipos')): ?>
-            <a href="/mantenimiento_iot_publicacion/modules/equipos/index.php"
+            <a href="/modules/equipos/index.php"
                class="nav-link">
                 <i class="fa-solid fa-industry"></i>
                 <span>Equipos</span>
@@ -54,7 +54,7 @@ $rolMostrar = $nombreRol[$rolActual] ?? 'Usuario';
         <?php endif; ?>
 
         <?php if (canAccess('sensores')): ?>
-            <a href="/mantenimiento_iot_publicacion/modules/sensores/index.php"
+            <a href="/modules/sensores/index.php"
                class="nav-link">
                 <i class="fa-solid fa-microchip"></i>
                 <span>Sensores IoT</span>
@@ -62,7 +62,7 @@ $rolMostrar = $nombreRol[$rolActual] ?? 'Usuario';
         <?php endif; ?>
 
         <?php if (canAccess('alertas')): ?>
-            <a href="/mantenimiento_iot_publicacion/modules/alertas/index.php"
+            <a href="/modules/alertas/index.php"
                class="nav-link">
                 <i class="fa-solid fa-triangle-exclamation"></i>
                 <span>Alertas</span>
@@ -70,7 +70,7 @@ $rolMostrar = $nombreRol[$rolActual] ?? 'Usuario';
         <?php endif; ?>
 
         <?php if (canAccess('mantenimiento')): ?>
-            <a href="/mantenimiento_iot_publicacion/modules/mantenimiento/index.php"
+            <a href="/modules/mantenimiento/index.php"
                class="nav-link">
                 <i class="fa-solid fa-screwdriver-wrench"></i>
                 <span>Mantenimientos</span>
@@ -80,7 +80,7 @@ $rolMostrar = $nombreRol[$rolActual] ?? 'Usuario';
         <span class="nav-section">ANÁLISIS Y CONTROL</span>
 
         <?php if (canAccess('historiales')): ?>
-            <a href="/mantenimiento_iot_publicacion/modules/historiales/index.php"
+            <a href="/modules/historiales/index.php"
                class="nav-link">
                 <i class="fa-solid fa-clock-rotate-left"></i>
                 <span>Historiales</span>
@@ -88,7 +88,7 @@ $rolMostrar = $nombreRol[$rolActual] ?? 'Usuario';
         <?php endif; ?>
 
         <?php if (canAccess('indicadores')): ?>
-            <a href="/mantenimiento_iot_publicacion/modules/indicadores/index.php"
+            <a href="/modules/indicadores/index.php"
                class="nav-link">
                 <i class="fa-solid fa-chart-line"></i>
                 <span>Indicadores</span>
@@ -98,7 +98,7 @@ $rolMostrar = $nombreRol[$rolActual] ?? 'Usuario';
         <?php if (canAccess('usuarios')): ?>
             <span class="nav-section">ADMINISTRACIÓN</span>
 
-            <a href="/mantenimiento_iot_publicacion/admin/usuarios.php"
+            <a href="/admin/usuarios.php"
                class="nav-link">
                 <i class="fa-solid fa-users"></i>
                 <span>Usuarios</span>
