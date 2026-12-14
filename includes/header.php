@@ -1,3 +1,9 @@
+<?php
+$rutaBase = (
+    strpos($_SERVER['SCRIPT_NAME'], '/modules/') !== false ||
+    strpos($_SERVER['SCRIPT_NAME'], '/admin/') !== false
+) ? '../../' : '';
+?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -9,7 +15,8 @@
         | Industrial Maintenance
     </title>
 
-    <link rel="stylesheet" href="/assets/css/estilos.css">
+    <link rel="stylesheet" href="<?= $rutaBase ?>assets/css/estilos.css">
+    <link rel="stylesheet" href="<?= $rutaBase ?>assets/css/modulos.css">
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
