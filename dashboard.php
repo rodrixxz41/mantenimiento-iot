@@ -7,7 +7,7 @@ require_once __DIR__ . '/config/database.php';
 $tituloPagina = 'Panel de control';
 
 /* =====================================
-   1. CONSULTAR INDICADORES PRINCIPALES
+1. CONSULTAR INDICADORES PRINCIPALES
 ===================================== */
 
 // Total de equipos
@@ -45,7 +45,7 @@ $mantenimientosMes = (int) $stmt->fetchColumn();
 
 
 /* =====================================
-   2. ESTADOS DE LOS EQUIPOS
+2. ESTADOS DE LOS EQUIPOS
 ===================================== */
 
 $estadosEquipos = [
@@ -69,7 +69,7 @@ foreach ($resultadoEstados as $fila) {
 
 
 /* =====================================
-   3. ALERTAS DE LOS ÚLTIMOS 7 DÍAS
+3. ALERTAS DE LOS ÚLTIMOS 7 DÍAS
 ===================================== */
 
 $fechas = [];
@@ -108,7 +108,7 @@ $datosAlertas = array_values($fechas);
 
 
 /* =====================================
-   4. MANTENIMIENTOS POR TIPO
+4. MANTENIMIENTOS POR TIPO
 ===================================== */
 
 $tiposMantenimiento = [
@@ -138,7 +138,7 @@ foreach ($stmt->fetchAll() as $fila) {
 
 
 /* =====================================
-   5. ÚLTIMOS EQUIPOS REGISTRADOS
+5. ÚLTIMOS EQUIPOS REGISTRADOS
 ===================================== */
 
 $ultimosEquipos = $conexion->query("
@@ -150,7 +150,7 @@ $ultimosEquipos = $conexion->query("
 
 
 /* =====================================
-   6. ÚLTIMAS ALERTAS REGISTRADAS
+6. ÚLTIMAS ALERTAS REGISTRADAS
 ===================================== */
 
 $ultimasAlertas = $conexion->query("
@@ -170,7 +170,7 @@ $ultimasAlertas = $conexion->query("
 
 
 /* =====================================
-   7. PREPARAR DATOS PARA JAVASCRIPT
+7. PREPARAR DATOS PARA JAVASCRIPT
 ===================================== */
 
 $datosGraficos = [
@@ -227,7 +227,7 @@ require_once __DIR__ . '/includes/sidebar.php';
                 </span>
             </div>
 
-            <form action="/mantenimiento_iot_publicacion/logout.php" method="POST">
+            <form action="/logout.php" method="POST">
                 <input type="hidden" name="csrf_token"
                        value="<?= htmlspecialchars($_SESSION['csrf_token'] ?? '') ?>">
 
