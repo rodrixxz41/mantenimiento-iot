@@ -9,7 +9,7 @@
         | Industrial Maintenance
     </title>
 
-    <link rel="stylesheet" href="/mantenimiento_iot_publicacion/assets/css/estilos.css">
+    <link rel="stylesheet" href="/assets/css/estilos.css">
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
