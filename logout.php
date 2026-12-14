@@ -41,5 +41,5 @@ if (ini_get('session.use_cookies')) {
 session_destroy();
 
 // Volver al inicio de sesión.
-header('Location: /mantenimiento_iot_publicacion/login.php');
+header('Location: /login.php');
 exit;
