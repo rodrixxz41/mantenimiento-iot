@@ -1,25 +1,31 @@
 <?php
 
-$host = "localhost";
-$dbname = "mantenimiento_iot_publicacion";
-$username = "root";
-$password = "";
+$host = "mysql-147d0908-mantenimientoiot-b442.l.aivencloud.com";
+$port = "19985";
+$dbname = "defaultdb";
+$username = "avnadmin";
+$password = getenv('DB_PASSWORD');
 
 try {
 
-    $conexion = new PDO(
-        "mysql:host=$host;port=3306;dbname=$dbname;charset=utf8mb4",
-        $username,
-        $password
-    );
+    $opciones = [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        PDO::MYSQL_ATTR_SSL_CA => true,
+        PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => false,
+    ];
 
-    $conexion->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-    $conexion->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
+    $conexion = new PDO(
+        "mysql:host=$host;port=$port;dbname=$dbname;charset=utf8mb4",
+        $username,
+        $password,
+        $opciones
+    );
 
 } catch (PDOException $e) {
 
     error_log($e->getMessage());
     http_response_code(500);
-    exit("Error al conectar con la base de datos.");
+    exit("Error al conectar con la base de datos: " . $e->getMessage());
 
 }
